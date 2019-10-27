@@ -1,5 +1,3 @@
-# Shaders
-
 There are wrapper classes to make the creation of shaders for OpenGL easier,
 but you will still have to write them in GLSL.
 
