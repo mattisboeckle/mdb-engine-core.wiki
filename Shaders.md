@@ -20,3 +20,9 @@ program.linkShader();
 ```
 
 **Note:** The file extension doesn't matter, but it is nice to keep them uniform.
+
+To then use the Shader and load values to it you must first call
+```java
+program.use();
+```
+and then load the values.
