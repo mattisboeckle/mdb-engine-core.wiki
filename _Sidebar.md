@@ -1,4 +1,4 @@
-1. Getting started
+1. [Getting started](https://github.com/MattisDerBock/mdb-engine-core/wiki/Getting-started)
     - Setting up a simple example
     - Using the GameEngine class
     - Using the Logger
