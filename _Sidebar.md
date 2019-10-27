@@ -3,7 +3,7 @@
     - Using the GameEngine class
     - Using the Logger
     - Getting basic input
-2. Event System
+2. [Event System](https://github.com/MattisDerBock/mdb-engine-core/wiki/Event-System)
     - Listening to Events
     - Creating and calling custom Events
 3. Loading Textures
