@@ -9,4 +9,4 @@ Model model = OBJLoader.loadModel(OBJ_FILE_PATH, TEXTURE_FILES_PATH, ASSIMP_FLAG
 
 You can add multiple flags by separating them with `|`.
 
-**Models can be rendered by adding them to a ModelRenderer**
+**Note:** Models can be rendered by adding them to a ModelRenderer
