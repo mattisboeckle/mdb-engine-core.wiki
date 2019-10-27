@@ -5,4 +5,6 @@ To load Models you need to use the `OBJLoader`
 Model model = OBJLoader.loadModel(OBJ_FILE_PATH, TEXTURE_FILES_PATH, ASSIMP_FLAGS);
 ```
 
-**ASSIMP_FLAGS** start with `Assimp.aiProcess_` you can add multiple flags by separating them with `|`.
+**ASSIMP_FLAGS** start with `Assimp.aiProcess_`.
+
+You can add multiple flags by separating them with `|`.
