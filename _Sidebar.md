@@ -1,16 +1,16 @@
-1. [Getting started](https://github.com/MattisDerBock/mdb-engine-core/wiki/Getting-started)
+1. **[Getting started](https://github.com/MattisDerBock/mdb-engine-core/wiki/Getting-started)**
     - Setting up a simple example
     - Using the GameEngine class
     - Using the Logger
     - Getting basic input
-2. [Event System](https://github.com/MattisDerBock/mdb-engine-core/wiki/Event-System)
+2. **[Event System](https://github.com/MattisDerBock/mdb-engine-core/wiki/Event-System)**
     - Listening to Events
     - Creating and calling custom Events
-3. Loading Textures
-4. Loading Models
-5. Shaders
-6. Creating GUIs
-7. Render System
+3. **Loading Textures**
+4. **Loading Models**
+5. **Shaders**
+6. **Creating GUIs**
+7. **Render System**
     - Using existing Renderers
         - FirstPersonRenderer
         - ModelRenderer
