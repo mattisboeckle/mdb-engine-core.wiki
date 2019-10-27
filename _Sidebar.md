@@ -1,12 +1,12 @@
 1. Getting started
-    1. Setting up a simple example
-    2. Using the GameEngine class
-    3. Using the Logger
-    4. Getting basic input
+    a. Setting up a simple example
+    b. Using the GameEngine class
+    c. Using the Logger
+    d. Getting basic input
 
 2. Event System
-    1. Listening to Events
-    2. Creating and calling custom Events
+    a. Listening to Events
+    b. Creating and calling custom Events
 
 3. Loading Textures
 4. Loading Models
@@ -14,7 +14,7 @@
 5. Shaders
 
 6. Render System
-    1. Using existing Renderers
+    a. Using existing Renderers
         1. FirstPersonRenderer
         2. ModelRenderer
-    2. Creating custom Renderers
+    b. Creating custom Renderers
