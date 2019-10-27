@@ -8,3 +8,5 @@ Model model = OBJLoader.loadModel(OBJ_FILE_PATH, TEXTURE_FILES_PATH, ASSIMP_FLAG
 **ASSIMP_FLAGS** start with `Assimp.aiProcess_`.
 
 You can add multiple flags by separating them with `|`.
+
+**Models can be rendered by adding them to a ModelRenderer**
