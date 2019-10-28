@@ -18,7 +18,7 @@ GUIElements can have different styles set with `GUIElement.setGUIStyle(GUIStyle)
 - GUIRedStyle
 - GUIWhiteStyle
 
-**Note:** In the future I want to create wrapper classes for the Nuklear functions because writing Elements like this feels clunky.
+**Note:** There are wrapper classes for parts of Nuklear. The GUIElement sysem will still work the same way
 
 To render a `GUIElement` add it to a `GUIRenderer` and register the Renderer to the `GUIManager`
 
